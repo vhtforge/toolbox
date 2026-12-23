@@ -1,4 +1,4 @@
-const WORKER_URL = "https://visitas.aliciaherrer.workers.dev/";
+const WORKER_URL = "https://visitas.vhtgorge.workers.dev/";
 
 export async function registrarVisita(nombreSitio) {
   const siteId = nombreSitio || window.location.hostname + window.location.pathname;
