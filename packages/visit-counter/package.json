@@ -1,0 +1,14 @@
+{
+  "name": "@vhtforge/visit-counter",
+  "version": "1.0.0",
+  "description": "Contador de visitas conectado a Cloudflare",
+  "main": "index.js",
+  "type": "module",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vhtforge/toolbox"
+  }
+}
